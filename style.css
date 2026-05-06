@@ -1,0 +1,128 @@
+/* reset spacing */
+*{
+    margin: 0;
+    box-sizing: border-box;
+}
+
+/* header style */
+header{
+    background: black;
+    padding: 20px;
+}
+
+/* nav layout */
+nav{
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+}
+
+/* nav links */
+nav a{
+    color: white;
+    text-decoration: none;
+}
+
+/* image full width */
+img{
+    width: 100%;
+    display: block;
+    object-fit: cover;
+}
+
+/* info section */
+.info{
+
+    /* place boxes next to each other */
+    display: flex;
+
+    /* space between */
+    justify-content: space-around;
+
+    /* spacing */
+    padding: 30px;
+    background-color: rgb(19, 18, 18);
+    gap: 20px;
+
+}
+/* each stat box */
+.box{
+
+    /* center text */
+    flex: 1;
+    text-align: center;
+    background: rgb(53, 52, 52);
+    border-radius: 10px;
+    padding: 20px;
+
+}
+
+/* big numbers */
+.box h2{
+
+    /* bigger text */
+    font-size: 40px;
+    color: white;
+
+
+}
+
+/* small labels */
+.box p{
+
+    /* slightly transparent */
+    opacity: 0.7;
+    color: white;
+
+}
+
+.highlight{
+    width: 100%;
+    background-color: black;
+    padding-top: 40px;
+    display: block;
+    object-fit: cover;
+    position: relative;
+    
+}
+
+footer .mailfooter{
+    min-height: 500px;
+}
+
+.overlay{
+    position: absolute;
+    display: block;
+    border-radius: 10px;
+    bottom: 50px;
+    left: 40px;
+    background-color: rgb(53, 52, 52);
+    padding: 40px;
+    max-width: 500px;
+
+}
+
+.overlay h2{
+    color: white;
+    font-size: 35px;
+    
+}
+.overlay p{
+    color: white;
+   font-size: 30px;
+}
+
+
+/* @media(min-width<500px){
+    .overlay{
+        max-width: 200px;
+
+    }
+    .overlay h2{
+        color: white;
+    }
+
+    .overlay p{
+        color: white;
+    }
+} */
